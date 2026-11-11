@@ -1,6 +1,6 @@
 # insta-kit
 
-Six skills Claude, gratuits, en français, pour gérer ton Instagram.
+Sept skills Claude, gratuits, en français, pour gérer ton Instagram.
 
 Le premier trouve les reels qui explosent dans ta niche et les classe selon combien chacun
 a battu son propre compte. Le deuxième t'écrit le tien à partir de ce qui marche, avec un
@@ -72,7 +72,7 @@ officielles (Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Bluesky
 Puis connecte tes réseaux dans PlugKit. Chaque skill le détecte et dit en une ligne ce que
 ça ajoute.
 
-## Les six
+## Les sept
 
 | commande | sans rien brancher | avec PlugKit |
 | --- | --- | --- |
@@ -82,10 +82,11 @@ Puis connecte tes réseaux dans PlugKit. Chaque skill le détecte et dit en une 
 | `/insta-dm` | La livraison du mot-clé, le premier message, la proposition de collab, deux relances. | L'automation : chaque commentaire avec ton mot-clé reçoit ton lien en DM, dans un bouton, sur Instagram et ta Page Facebook. |
 | `/insta-reponses` | Tu colles tes commentaires, il les trie en six seaux et écrit les réponses qui valent la peine. | Les commentaires en attente lus sur tous tes posts, les réponses envoyées après un « oui » sur le lot. |
 | `/insta-stats` | Tu colles tes stats, il classe au multiple et aux partages, pas aux vues, et sort ton meilleur reel du mois. | Les stats de tous tes réseaux lues directement, un classement par réseau. |
+| `/insta-humain` | Il retire ce qui sonne IA dans un texte en français (tirets cadratins, tics de l'IA, caractères invisibles), puis note ce qui reste. | Rien à brancher : il tourne sur ta machine. |
 
-Et une étape interne, `insta-humain`, que les quatre skills qui écrivent appellent avant de
-te montrer un texte : elle retire les tirets cadratins, les tics de l'IA en français et les
-caractères invisibles, puis note ce qui reste.
+Les quatre skills qui écrivent (`/insta-reel`, `/insta-publier`, `/insta-dm`, `/insta-reponses`)
+appellent `/insta-humain` tout seuls avant de te montrer un texte. Tu peux aussi l'appeler sur
+n'importe quel texte : « humanise », « ça sonne IA ? ».
 
 ## Les outils qui tournent
 
